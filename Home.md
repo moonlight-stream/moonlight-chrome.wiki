@@ -6,7 +6,7 @@ Only Chrome-specific information is here.  For general Moonlight information, se
 ## Reading the Chrome App Logs
 To enable debugging of packed apps (like the release .crx for Moonlight), head over to `chrome://flags`, and enable `Debugging for packed apps`
 
-After restarting chrome, you should be able to right click -> `inspect` the moonlight app.  It may be helpful to take moonlight out of fullscreen by clicking somewhere on the app and hitting `esc`.  The Javascript console will appear in the bottom pane, or as a tab along the top.  Moonlight-Chrome writes all its log messages to this console.
+After restarting chrome, you should be able to right click -> `inspect` in the moonlight app.  It may be helpful to take moonlight out of fullscreen by clicking somewhere on the app and hitting `esc`.  The Javascript console will appear in the bottom pane, or as a tab along the top.  Moonlight-Chrome writes all its log messages to this console.
 
 
 ## Deleting all stored pairings
